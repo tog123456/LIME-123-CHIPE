@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Generates 640x480 60Hz VGA video signals to run a playable Ping Pong game with an AI paddle and digital scoreboards.
 
 ## How to test
 
-Explain how to use your project
+Connect a Tiny VGA Pmod and Gamepad Pmod, reset the chip, and move the left paddle up and down to score.
 
 ## External hardware
 
