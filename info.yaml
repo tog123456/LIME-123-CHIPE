@@ -1,20 +1,19 @@
-
 # Tiny Tapeout project information
 project:
-  title:        ""      Ping Pong Arcade ASIC
-  author:       ""      tog123456
-  discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  ""      # One line description of what your project does
-  language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
-  clock_hz:     25175000       # Clock frequency in Hz (or 0 if not applicable)
+  title:        "Ping Pong Arcade ASIC"
+  author:       "tog123456"
+  discord:      ""
+  description:  "60Hz VGA Ping Pong game with AI and scoreboard"
+  language:     "Verilog"
+  clock_hz:     25175000
 
   # How many tiles your design occupies? A single tile is about 167x108 uM.
-  tiles: "1x1"          # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 6x2 or 8x2
+  tiles: "1x1"
 
-  # Your top module name must start with "tt_um_". Make it unique by including your github username:
+  # Your top module name must start with "tt_um_".
   top_module:  "tt_um_gamepad_pmod_demo"
-  
-  # List your project's source files here. Source files must be in ./src and you must list each source file separately, one per line:
+
+  # List your project's source files here.
   source_files:
     - "project.v"
     - "gamepad_pmod.v"
@@ -22,13 +21,13 @@ project:
 # The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
 pinout:
   # Inputs
-  ui[0]: ""
-  ui[1]: ""
+  ui[0]: "Paddle Up"
+  ui[1]: "Paddle Down"
   ui[2]: ""
   ui[3]: ""
-  ui[4]: ""
-  ui[5]: ""
-  ui[6]: ""
+  ui[4]: "Gamepad Latch"
+  ui[5]: "Gamepad Clock"
+  ui[6]: "Gamepad Data"
   ui[7]: ""
 
   # Outputs
